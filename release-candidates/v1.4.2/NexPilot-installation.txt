@@ -1,0 +1,63 @@
+NexPilot 1.4.2 by Nexdev
+
+Expired connections are permanently deleted, including those already expired
+before this update. Reconnect with a new connection. The expiry of a separate
+Full access grant leaves an unexpired key in place.
+
+For an existing installation, open Dashboard > Updates in WordPress and
+use the signed NexPilot update. Test on staging before updating production.
+
+For manual installation, upload the intact plugin ZIP via Plugins > Add New >
+Upload Plugin. On an existing installation, select Replace current with uploaded
+if WordPress offers that option. Open Tools > NexPilot to review permissions.
+Keep the ZIP and its accompanying signature files together for verification.
+
+For a new key, select New connection and then Connection key. Unexpired keys
+retain their permissions. To change one, select Connections > Edit access.
+Full access explicitly authorizes all NexPilot operations, including PHP, SQL,
+file changes, account deletion and refunds, without further approval. Choose a
+short duration for a trusted tool only. Revoke a lost key immediately.
+
+Εγκατάσταση και σύνδεση
+
+Οι ληγμένες συνδέσεις διαγράφονται οριστικά, ακόμη κι αν είχαν λήξει πριν
+από την ενημέρωση. Για επανασύνδεση χρειάζεται νέα σύνδεση. Αν λήξει μόνο
+το Full access, το έγκυρο κλειδί διατηρείται.
+
+Σε υπάρχουσα εγκατάσταση άνοιξε Πίνακας ελέγχου → Ενημερώσεις και επίλεξε
+την ενημέρωση του NexPilot. Τα έγκυρα κλειδιά διατηρούν τα δικαιώματά τους.
+Για νέα εγκατάσταση ανέβασε το ZIP από Πρόσθετα → Προσθήκη νέου →
+Μεταφόρτωση πρόσθετου και ενεργοποίησε το NexPilot. Δοκίμασε πρώτα
+σε δοκιμαστικό αντίγραφο και κράτησε αντίγραφο ασφαλείας.
+
+Στα Εργαλεία → NexPilot → New connection διάλεξε την εφαρμογή σου
+και Connection key. Για υπάρχον κλειδί πήγαινε στο Connections → Edit access.
+Για σελίδες, άρθρα, προϊόντα και παραγγελίες επίλεξε WordPress + shop.
+Το Full access επιτρέπει μεταξύ άλλων PHP, SQL, αλλαγές αρχείων, διαγραφές
+λογαριασμών και επιστροφές χρημάτων χωρίς άλλη έγκριση. Επίλεξε το μικρότερο
+διάστημα που χρειάζεσαι, μόνο για εφαρμογή που εμπιστεύεσαι. Μην κοινοποιείς
+το κλειδί. Αν χαθεί, επίλεξε αμέσως Revoke connection.
+
+Key duration • Διάρκεια κλειδιού
+
+Choose 30 days, 90 days, 1 year (365 days), or Until revoked. For a permanent
+grant select Full access → Access duration → Until revoked (no expiry).
+This also removes the key expiry. Confirm only for a trusted tool.
+Stop access leaves read access. Revoke connection blocks the key.
+
+Επίλεξε 30 ημέρες, 90 ημέρες, 1 έτος (365 ημέρες) ή χωρίς λήξη.
+Για Full access χωρίς λήξη επίλεξε Access duration → Until revoked (no expiry).
+Το κλειδί θα οριστεί αυτόματα χωρίς λήξη. Επιβεβαίωσε μόνο για έμπιστη εφαρμογή.
+Με Stop access κρατάς μόνο την ανάγνωση. Με Revoke connection ακυρώνεις το κλειδί.
+Η ενημέρωση δεν αλλάζει τη διάρκεια ενεργών συνδέσεων.
+
+Administrator toolbar • Μπάρα διαχειριστή
+
+Click NexPilot to open Connections. Red indicates standing preapproval without
+expiry, orange indicates pending approvals, green an active connection and
+grey no active connections or a disabled connector. Read the menu for details.
+
+Πάτησε το NexPilot για να ανοίξεις τις συνδέσεις. Το κόκκινο δείχνει προέγκριση
+χωρίς λήξη, το πορτοκαλί εκκρεμείς εγκρίσεις και το πράσινο ενεργή σύνδεση.
+Το γκρι εμφανίζεται όταν δεν υπάρχει ενεργή σύνδεση ή το NexPilot είναι
+απενεργοποιημένο. Άνοιξε το μενού για λεπτομέρειες.
