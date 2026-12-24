@@ -1,0 +1,8 @@
+{
+    "version": "1.4.1",
+    "sha256": "1128d6fd5f5538d522b00b25231924c8c50dd30267c9e0281323760402973245",
+    "bytes": 174815,
+    "source_commit": "bf599c79a1ce88995914718543ac44b61e43bde1",
+    "ci_run": 51635971203,
+    "notes": "Connection keys now support 30 days (default), 90 days, 1 year (365 days), or Until revoked. For ongoing Full access select Access duration \u2192 Until revoked (no expiry) and confirm. This also removes the key expiry. Existing connections keep their deadlines. Extending the key alone does not extend an existing grant. Full access includes unrestricted code execution and irreversible site changes. Only grant it to a trusted tool. Stop access keeps read access. Revoke connection blocks the key. OAuth and short-lived operation limits are unchanged."
+}
