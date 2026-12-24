@@ -1,0 +1,8 @@
+{
+    "version": "1.4.0",
+    "sha256": "40971d23575d3e77476e443434461f022015aa054946f484a5e02cd227369510",
+    "bytes": 173036,
+    "source_commit": "876be7dd6909aa0d66fd2287044ef9cc12e171d2",
+    "ci_run": 51634528923,
+    "notes": "Simplified connection settings. One key can now edit WordPress pages, publish blog posts with covers and manage WooCommerce. Existing connections keep their permissions. The optional Full access profile requires explicit owner consent and a time limit. It authorizes all supported operations without individual approvals, including unrestricted PHP, SQL, file changes, account deletions and refunds. Choose a short window and use a trusted client only. Stop access restores read-only access. Revoke connection blocks the key. Test the update on staging before production."
+}
