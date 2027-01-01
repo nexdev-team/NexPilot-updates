@@ -1,0 +1,8 @@
+{
+    "version": "1.4.3",
+    "sha256": "2d4761aec8ca4181f60ce27f3e9342b4d4468ca91b16a0089587a346c079cd32",
+    "bytes": 178161,
+    "source_commit": "bf8f36fef8a922138df4b2f970333f7bb9daabb1",
+    "ci_run": 53195291778,
+    "notes": "## Security Update\n\n- Temporary administrator sessions recheck the owner, credential and authorization. Sign-in tickets, upload tickets and temporary sessions expire within the applicable authorization window.\n- Revocation cancels the connection’s unused tickets. Older connections remain accessible for review and revocation, with complete pending approval counts beyond 100 entries.\n- Valid keys, permissions and expiry dates are preserved, including Full access until revoked, Blog and WooCommerce. An existing temporary NexPilot administrator session may require a new sign-in.\n\n## Ενημέρωση ασφαλείας\n\n- Οι προσωρινές συνεδρίες διαχειριστή ελέγχουν ξανά τον κάτοχο, το κλειδί και την εξουσιοδότηση. Οι άδειες εισόδου και μεταφόρτωσης λήγουν εντός του επιτρεπόμενου χρόνου.\n- Η ανάκληση ακυρώνει και τις αχρησιμοποίητες άδειες της σύνδεσης. Μπορείς να ελέγξεις και να ανακαλέσεις παλαιότερες συνδέσεις. Ο μετρητής εγκρίσεων καλύπτει και λίστες άνω των 100 εγγραφών.\n- Διατηρούνται τα έγκυρα κλειδιά και οι ρυθμίσεις Full access, Blog και WooCommerce. Μια προσωρινή συνεδρία διαχειριστή του NexPilot μπορεί να χρειαστεί νέα είσοδο."
+}
